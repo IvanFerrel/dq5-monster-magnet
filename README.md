@@ -27,6 +27,9 @@ Notes:
 - The Hero only needs to have it equipped when the battle ends. He does not need to land the final
   blow, and he does not need to be alive or in the front line.
 - USA and EUR saves are compatible: rename the save file to match the ROM name.
+- **Don't load save states made before patching**: the game will freeze. Load your in-game save
+  (.sav/.srm) instead. Tip: load the old save state on the unpatched ROM, save at a church, then
+  switch to the patched ROM.
 
 ## Download and patching
 
