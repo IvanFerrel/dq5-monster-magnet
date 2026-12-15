@@ -1,5 +1,10 @@
 # Dragon Quest V (DS) – Monster Magnet
 
+> [!WARNING]
+> **Save states made before patching are not compatible and will crash the game.** Load your
+> in-game save (.sav/.srm) instead. To keep progress from an old save state: load it on the
+> unpatched ROM, save at a church, then switch to the patched ROM.
+
 Fan patch that adds the **Monster Magnet** accessory (モンスターブローチ) from the smartphone version of
 Dragon Quest V to the Nintendo DS game. It works with the USA, Europe and Japan releases.
 
