@@ -89,7 +89,8 @@ smartphone chances instead.
 * Code: the recruit roll and the 7-row casino list were written in Thumb assembly (ARM9 and
   overlays 0, 19 and 27). The EUR and JPN patches use the same code, located by pattern matching.
 * Files rebuilt with ndspy, without touching the rest of the game. Tested in DeSmuME (all three
-  regions boot, casino exchange works) and with a real battle to check the recruit chance.
+  regions boot, casino exchange works) and with a real battle to check the recruit chance. Also
+  played on melonDS.
 
 ## More screenshots
 
