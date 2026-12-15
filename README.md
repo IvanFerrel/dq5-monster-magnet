@@ -101,7 +101,9 @@ smartphone chances instead.
 
 ## Credits
 
-Ivan: idea, design and testing.
+- **Ivan Ferrel**: idea, design and testing.
 
-Dragon Quest V © Square Enix / ArtePiazza. This is a non-commercial fan patch. No copyrighted game
-data or ROMs are included. Please don't share patched ROMs.
+## Legal
+
+Unofficial fan patch, not affiliated with Square Enix or ArtePiazza. *Dragon Quest* is a trademark of Square Enix.
+No ROM is included: you need your own copy of the game. Please don't share patched ROMs.
