@@ -22,7 +22,8 @@ Dragon Quest V to the Nintendo DS game. It works with the USA, Europe and Japan 
   Spanish, French, German, Italian and Japanese.
 
 Notes:
-- Only one magnet can be equipped, because the Hero has one accessory slot.
+- The magnet can be worn together with the Hero's other accessories. The effect does not stack:
+  the game only checks whether the Hero has a Monster Magnet equipped, so extra magnets do nothing.
 - The Hero only needs to have it equipped when the battle ends. He does not need to land the final
   blow, and he does not need to be alive or in the front line.
 - USA and EUR saves are compatible: rename the save file to match the ROM name.
