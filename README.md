@@ -78,6 +78,19 @@ recruit count. The new routine reads the same chances from a table of power-of-t
 If the Hero has item 0x108 equipped and the rank is 1–6, it reads a second table with the
 smartphone chances instead.
 
+## How it was made
+
+* New item 0x108 added to the item, appraisal and casino prize tables of the USA ROM. Name and
+  description were written into the game's own text files for every language.
+* Icon: the Restless Heart graphic, taken from Dragon Quest VI DS (same ArtePiazza engine) and
+  recoloured to DQ5's item icon palette.
+* Recruit chances: the official smartphone Monster Magnet table, as listed on
+  [dragon-quest.org](https://dragon-quest.org/wiki/Monster_magnet).
+* Code: the recruit roll and the 7-row casino list were written in Thumb assembly (ARM9 and
+  overlays 0, 19 and 27). The EUR and JPN patches use the same code, located by pattern matching.
+* Files rebuilt with ndspy, without touching the rest of the game. Tested in DeSmuME (all three
+  regions boot, casino exchange works) and with a real battle to check the recruit chance.
+
 ## More screenshots
 
 | | |
